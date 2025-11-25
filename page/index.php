@@ -1,7 +1,7 @@
 <?php
 include "./function/connection.php";
 try {
-    $query = mysqli_query($connection, "SELECT nama FROM kontak");
+    $query = mysqli_query($connection, "SELECT nama FROM user");
     $data = mysqli_fetch_all($query);
     $count = count($data);
 } catch (\Throwable $th) {

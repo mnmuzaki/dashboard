@@ -3,7 +3,7 @@
 $hostname = "localhost";
 $username = "root";
 $password = "";
-$database = "tutor_php";
+$database = "eksperimen_crud";
 
 $connection = mysqli_connect($hostname, $username, $password, $database);
 

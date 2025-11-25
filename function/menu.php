@@ -24,6 +24,15 @@ if (isset($_GET['halaman'])) {
         case 'user':
             include "page/user/view.php";
             break;
+        case 'tambah_user':
+            include "page/user/add.php";
+            break;
+        case 'ubah_user':
+            include "page/user/edit.php";
+            break;
+        case 'hapus_user':
+            include "page/user/delete.php";
+            break;
         default:
             include "page/error.php";
     }
